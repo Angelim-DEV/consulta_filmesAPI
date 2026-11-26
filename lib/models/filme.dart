@@ -16,7 +16,7 @@ class Filme {
       titulo: json['Title'] ?? '',
       ano: json['Year'] ?? '',
       descricao: json['Plot'] ?? '',
-      poster: json['Poster'] ?? '',
+      poster: json['Poster'] ?? ''
     );
   }
 }
