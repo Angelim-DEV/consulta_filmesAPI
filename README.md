@@ -1,17 +1,15 @@
 # consulta_api_filmes
 
-A new Flutter project.
+projeto flutter + dart capaz de realizar consultas sobre filmes
 
-## Getting Started
+## tecnologias
 
-This project is a starting point for a Flutter application.
+Este projeto foi realizado usufruindo de conhecimentos sobre programação mobile Dart e o framework Flutter
 
-A few resources to get you started if this is your first Flutter project:
+Alguns recursos utilizados dentro do projeto;
 
 - [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
 - [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
 - [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
